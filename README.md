@@ -8,11 +8,11 @@ An interactive, end-to-end **Streamlit** classification dashboard built for the 
 
 ## Student & Submission Information
 
-* **Student Name:** `[Your Full Name]`
-* **Student Number:** `[Your Student Number]`
+* **Student Name:** Zeynep Sude Doğan
+* **Student Number:** `0515230012`
 * **Course:** Programming for Data Science — Term Project
-* **Public GitHub Repository:** `[https://github.com/<your-username>/pds-streamlit-<studentnumber>]`
-* **Live Streamlit App:** `[https://<your-app-name>.streamlit.app]`
+* **Public GitHub Repository:** [https://github.com/zsudedogan/pds-streamlit-0515230012](https://github.com/zsudedogan/pds-streamlit-0515230012)
+* **Live Streamlit App:** [https://pds-app-0515230012-yprmyekjheftvb44enhwju.streamlit.app/](https://pds-app-0515230012-yprmyekjheftvb44enhwju.streamlit.app/)
 
 ---
 
@@ -87,8 +87,8 @@ online-shopping-prediction/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/pds-streamlit-<studentnumber>.git
-   cd pds-streamlit-<studentnumber>
+   git clone https://github.com/zsudedogan/pds-streamlit-0515230012.git
+   cd pds-streamlit-0515230012
    ```
 
 2. **Create and activate a virtual environment (recommended):**
